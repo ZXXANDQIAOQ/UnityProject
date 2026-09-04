@@ -3,3 +3,7 @@
 2:  git add 
 3:  git commit -m ""
 4:  git push origin main
+
+投屏软件记录:
+https://quickmirror.lanzoul.com/b04q2pocj
+密码:fmoz
